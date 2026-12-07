@@ -285,6 +285,7 @@ config EXYNOS_DEBUG_FREQ
 	  devfreq are changed. In case of that, print error message
 
 source "drivers/soc/samsung/exynos_cpu_perf/Kconfig"
+source "drivers/soc/samsung/m12-model/Kconfig"
 endif
 
 source "drivers/soc/samsung/exynos-hdcp/Kconfig"
